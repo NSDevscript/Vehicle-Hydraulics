@@ -7,3 +7,6 @@ An advanced and fully synchronized script that adds a premium hydraulics system 
 2. Open your `server.cfg` file and add the following line:
    ```cfg
    ensure Hydraulic_NSDev
+
+🛡️ Rights & Credits
+Developed By: NSDev official Discord store.
